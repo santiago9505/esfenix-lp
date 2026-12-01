@@ -129,11 +129,8 @@ export function openQuoteSummary(options) {
           }),
         ]),
       ]);
-      continueButton.disabled = true;
       return;
     }
-
-    continueButton.disabled = false;
 
     replaceChildren(body, [
       el('div', { class: 'cat-quote-meta' }, [
